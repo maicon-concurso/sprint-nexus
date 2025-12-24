@@ -1,0 +1,122 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Diagnostic reports (https://nodejs.org/api/report.html)
+.report/
+# c8 ignore coverage
+coverage/
+.nyc_output/
+.treport/
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# TypeScript v1 declaration files
+typings/
+
+# Optional object files that tools sometimes create
+*.obj
+*.d.ts
+*.tsbuildinfo
+*.action.js
+*.factory.js
+*.hmap
+*.js.map
+*.mjs.map
+*.cjs.map
+
+# Optional npm cache directory
+.npm/
+
+# Optional eslint cache
+.eslintcache
+
+# Optional stylelint cache
+.stylelintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js build output
+.next/
+out/
+
+# Nuxt.js build / generate output
+.nuxt/
+dist/
+
+# Gatsby files
+.cache/
+public/
+
+# vuepress build output
+.vuepress/dist
+
+# modern-web dev server cache
+.web/
+
+# Docusaurus cache
+.docusaurus/
+
+# Serverless directories
+.serverless/
+.webpack/
+.nargo/ # for Aztec Noir contracts
+.last_deploy
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local
+.dynamodb/
+
+# TernJS port file
+.tern-port
+
+# Chokidar file watcher glean
+.chokidar-custom-files
+
+# Mac/Linux system files
+.DS_Store
+.AppleDouble
+.LSOverride
+# Thumbnails
+._*
+.Trashes
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.VolumeIcon.icns
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
